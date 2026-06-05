@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="kn"> {# Kannada language specified #}
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>{% block title %}ಕನ್ನಡ ಕಲಿ (Kannada Kali){% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;700&family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Noto Sans', sans-serif; 
+            margin: 0; 
+            padding:0;
+            background-color: #f8f9fa; 
+            color: #343a40; 
+            line-height: 1.6;
+        }
+        .kannada-text, .kannada-font { font-family: 'Noto Sans Kannada', sans-serif; }
+        nav.navbar { 
+            background-color: #007bff; 
+            padding: 1rem 2rem; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav.navbar a { 
+            color: white; 
+            margin-right: 20px; 
+            text-decoration: none; 
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+        nav.navbar a:hover { text-decoration: underline; }
+        .container { 
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: white; 
+            padding: 25px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 15px rgba(0,0,0,0.1); 
+        }
+        h1, h2, h3 { color: #0056b3; font-family: 'Noto Sans Kannada', 'Noto Sans', sans-serif; }
+        h1 { border-bottom: 2px solid #dee2e6; padding-bottom: 0.5em; margin-bottom: 0.75em;}
+        ul { list-style-type: none; padding: 0; }
+        li { margin-bottom: 12px; }
+        .card { 
+            border: 1px solid #e0e0e0; 
+            padding: 20px; 
+            margin-bottom: 20px; 
+            border-radius: 8px; 
+            background-color: #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .dialogue-item p.kannada-text { font-size: 1.3em; color: #28a745; margin-bottom: 0.3em; }
+        .dialogue-item p.english-text { font-size: 1em; color: #5a5a5a; margin-top: 0; font-style: italic;}
+        .vocab-item .kannada-text { font-weight: bold; color: #17a2b8; }
+        .note-item { padding-left: 20px; border-left: 3px solid #ffc107; margin-bottom: 10px;}
+        .button {
+            display: inline-block;
+            padding: 10px 18px;
+            margin: 8px 5px 8px 0;
+            background-color: #007bff;
+            color: white !important;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s ease-in-out;
+            font-weight: 500;
+        }
+        .button:hover { background-color: #0056b3; }
+        .button-secondary { background-color: #6c757d; }
+        .button-secondary:hover { background-color: #545b62; }
+        .navigation-buttons { margin-top: 25px; padding-top: 15px; border-top: 1px solid #eee; }
+        .footer { text-align: center; margin-top: 30px; padding: 20px; font-size: 0.9em; color: #6c757d; }
+    </style>
+</head>
+<body>
+    <nav class="navbar kannada-font">
+        <a href="{{ url_for('index') }}">ಮುಖಪುಟ (Home)</a>
+    </nav>
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+    <footer class="footer">
+        <p>&copy; 2025 Kannada Kali App</p>
+    </footer>
+</body>
+</html>
