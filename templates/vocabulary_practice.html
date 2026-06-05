@@ -1,0 +1,35 @@
+{% extends 'layout.html' %}
+
+{% block title %}Vocabulary - {{ lesson.title }}{% endblock %}
+
+{% block content %}
+<h1 class="kannada-font">ಶಬ್ದಕೋಶ (Vocabulary)</h1>
+<h3>{{ lesson.title }}</h3>
+
+<div style="margin-bottom: 25px;">
+    <a class="button button-secondary" href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}">Back to Lesson</a>
+</div>
+
+<div class="card" style="padding: 0;">
+    <table style="width: 100%; border-collapse: collapse;">
+        <thead>
+            <tr style="border-bottom: 2px solid #dee2e6; text-align: left; background-color: #f1f3f5;">
+                <th style="padding: 15px;" class="kannada-font">ಕನ್ನಡ (Kannada)</th>
+                <th style="padding: 15px;">English Meaning</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in lesson.vocabulary %}
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 15px; font-size: 1.25em;" class="kannada-text vocab-item">{{ item.kannada }}</td>
+                <td style="padding: 15px;">{{ item.english }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<div class="navigation-buttons">
+    <a class="button" href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}">Back to Lesson</a>
+</div>
+{% endblock %}

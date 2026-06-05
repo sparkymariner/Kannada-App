@@ -1,0 +1,29 @@
+{% extends 'layout.html' %}
+
+{% block title %}Exercises - {{ lesson.title }}{% endblock %}
+
+{% block content %}
+<h1 class="kannada-font">ಅಭ್ಯಾಸಗಳು (Exercises)</h1>
+<h3>{{ lesson.title }}</h3>
+
+<div style="margin-bottom: 25px;">
+    <a class="button button-secondary" href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}">Back to Lesson</a>
+</div>
+
+<div class="card">
+    <p>Try to translate or answer the following questions in Kannada:</p>
+    <ol style="padding-left: 20px;">
+        {% for exercise in lesson.exercises %}
+        <li style="margin-bottom: 25px;">
+            <p class="kannada-text" style="font-size: 1.25em; font-weight: bold; margin-bottom: 5px; color: #28a745;">{{ exercise.kannada }}</p>
+            <p style="color: #666; font-style: italic; margin-top: 0; margin-bottom: 10px;">English cue: {{ exercise.english_prompt }}</p>
+            <input type="text" placeholder="Type your answer here..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 1em; max-width: 500px; box-sizing: border-box;">
+        </li>
+        {% endfor %}
+    </ol>
+</div>
+
+<div class="navigation-buttons">
+    <a class="button" href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}">Back to Lesson</a>
+</div>
+{% endblock %}

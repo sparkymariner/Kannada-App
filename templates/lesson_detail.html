@@ -1,0 +1,43 @@
+{% extends 'layout.html' %}
+
+{% block title %}{{ lesson.title }}{% endblock %}
+
+{% block content %}
+<h1 class="kannada-font">{{ lesson.title }}</h1>
+
+<div style="margin-bottom: 25px;">
+    <a class="button button-secondary" href="{{ url_for('index') }}">Back to Home</a>
+    <a class="button" href="{{ url_for('lesson_vocabulary', lesson_id=lesson.id) }}">Vocabulary Practice</a>
+    <a class="button" href="{{ url_for('lesson_exercises', lesson_id=lesson.id) }}">Practice Exercises</a>
+</div>
+
+<h2>ಮಾದರಿ ಸಂಭಾಷಣೆ (Sample Dialogue)</h2>
+<div class="card">
+    {% for item in lesson.dialogue %}
+    <div class="dialogue-item" style="margin-bottom: 15px;">
+        <p class="kannada-text" style="font-weight: bold; margin-bottom: 2px;">{{ item.kannada }}</p>
+        <p class="english-text" style="margin-top: 0; color: #555;">{{ item.english }}</p>
+    </div>
+    {% endfor %}
+</div>
+
+{% if lesson.notes %}
+<h2>ಟಿಪ್ಪಣಿಗಳು (Notes)</h2>
+<div class="card">
+    {% for note in lesson.notes %}
+    <div class="note-item">
+        <p>{{ note }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endif %}
+
+<div class="navigation-buttons">
+    {% if lesson.id > 1 %}
+    <a class="button" href="{{ url_for('lesson_detail', lesson_id=lesson.id - 1) }}">&larr; Previous Lesson</a>
+    {% endif %}
+    {% if lesson.id < num_lessons %}
+    <a class="button" href="{{ url_for('lesson_detail', lesson_id=lesson.id + 1) }}">Next Lesson &rarr;</a>
+    {% endif %}
+</div>
+{% endblock %}
