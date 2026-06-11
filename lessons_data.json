@@ -1,0 +1,935 @@
+[
+    {
+        "id": 1,
+        "title": "ಪಾಠ ೧: ನಮಸ್ಕಾರ (paaTha 1: namaskaara - Greetings)",
+        "source_pdf_page_start": 1,
+        "source_pdf_page_end": 3,
+        "dialogue": [
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ (Student): ನಮಸ್ಕಾರ ಸಾರ್ (namaskaara saar).",
+                "english": "Namaskara Sir. "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ (Teacher): ನಮಸ್ಕಾರ. ನೀವು ಯಾರು? (namaskaara. niivu yaaru?)",
+                "english": "Namaskara. Who are you? "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ: ನಾನು ಎಂಜಿನಿಯರಿಂಗ್ ವಿದ್ಯಾರ್ಥಿ (naanu engg. vidyaarthi).",
+                "english": "I am an engineering student. "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ: ನಿಮ್ಮ ಹೆಸರು ಏನು? (nimma hesaru eenu?)",
+                "english": "What is your name? "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ: ನನ್ನ ಹೆಸರು ವಸು. ನೀವು ಯಾರು ಸಾರ್? (nanna hesaru Vasu. niivu yaaru saar?)",
+                "english": "My name is Vasu. Who are you? "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ: ನಾನು ಕನ್ನಡ ಮೇಷ್ಟ್ರು (naanu kannaDa meeshTru).",
+                "english": "I am a kannada teacher. "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ: ನಿಮ್ಮ ಹೆಸರು ಏನು? (nimma hesaru eenu?)",
+                "english": "What is your name? "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ: ನನ್ನ ಹೆಸರು ಪ್ರಸಾದ್ (nanna hesaru Prasad).",
+                "english": "My name is Prasad. "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ: ನನ್ನ ಮಾತೃಭಾಷೆ ಕನ್ನಡ (nanna matrubhaashe kannaDa).",
+                "english": "My mother tongue is kannada. "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ: ನಿಮ್ಮ ಮಾತೃಭಾಷೆ ಯಾವುದು? (nimma maatrubhaashe yaavudu?)",
+                "english": "Which is your mother tongue? "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ: ನನ್ನ ಮಾತೃಭಾಷೆ ಹಿಂದಿ (nanna maatrubhaashe hindi).",
+                "english": "My mother tongue is hindi. "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ: ನಿಮ್ಮ ಊರು ಯಾವುದು? (nimma uuru yaavudu?)",
+                "english": "Which is your native place/ hometown? "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ: ನನ್ನ ಊರು ದಿಲ್ಲಿ (nanna uuru dilli).",
+                "english": "My native place is Delhi. "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ: ಇವರು ಯಾರು ಸಾರ್? (ivaru yaaru saar?)",
+                "english": "Who is he sir? "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ: ಇವರು ನನ್ನ ಸ್ನೇಹಿತ. ಇವರ ಹೆಸರು ಮೂರ್ತಿ (ivaru nanna sneehita. ivara hesaru Murthy).",
+                "english": "He is my friend. His name is Murthy. "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ: ಅವರು ಯಾರು? ಅವರ ಹೆಸರು ಏನು? (avaru yaaru? avara hesaru eenu?)",
+                "english": "Who is she? What is her name? "
+            },
+            {
+                "kannada": "ಶಿಕ್ಷಕ: ಅವರು ನನ್ನ ಸ್ನೇಹಿತೆ. ಅವರ ಹೆಸರು ಸುಮಾ (avaru nanna sneehite. avara hesaru Suma).",
+                "english": "She is my friend. Her name is Suma. "
+            }
+        ],
+        "vocabulary": [
+            {
+                "kannada": "ನಮಸ್ಕಾರ (namaskaara)",
+                "english": "word of greeting (good morning/afternoon/evening) "
+            },
+            {
+                "kannada": "ನಾನು (naanu)",
+                "english": "I "
+            },
+            {
+                "kannada": "ನಾವು (naavu)",
+                "english": "we "
+            },
+            {
+                "kannada": "ನೀವು (niivu)",
+                "english": "you (honorific singular or plural) "
+            },
+            {
+                "kannada": "ಇವರು (ivaru)",
+                "english": "he/she/they (hon. sing. or plural-proximate) "
+            },
+            {
+                "kannada": "ಅವರು (avaru)",
+                "english": "he/she/they (hon. sing. or plural-remote) "
+            },
+            {
+                "kannada": "ನನ್ನ (nanna)",
+                "english": "my "
+            },
+            {
+                "kannada": "ನಮ್ಮ (namma)",
+                "english": "our "
+            },
+            {
+                "kannada": "ನಿಮ್ಮ (nimma)",
+                "english": "your (hon. sing. or plural) "
+            },
+            {
+                "kannada": "ಇವರ (ivara)",
+                "english": "his/her/their (hon. sing. or plural-proximate) "
+            },
+            {
+                "kannada": "ಅವರ (avara)",
+                "english": "his/her/their (hon. sing. or plural-remote) "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿ (vidyaarthi)",
+                "english": "student (male) "
+            },
+            {
+                "kannada": "ವಿದ್ಯಾರ್ಥಿನಿ (vidyaarthini)",
+                "english": "student (female) "
+            },
+            {
+                "kannada": "ಹೆಸರು (hesaru)",
+                "english": "name "
+            },
+            {
+                "kannada": "ಏನು (eenu)",
+                "english": "what "
+            },
+            {
+                "kannada": "ಯಾವುದು (yaavudu)",
+                "english": "which one "
+            },
+            {
+                "kannada": "ಸ್ನೇಹಿತ (sneehita)",
+                "english": "friend (male) "
+            },
+            {
+                "kannada": "ಸ್ನೇಹಿತೆ (sneehite)",
+                "english": "friend (female) "
+            },
+            {
+                "kannada": "ಮೇಷ್ಟ್ರು (meeshTru)",
+                "english": "teacher "
+            },
+            {
+                "kannada": "ಮಾತೃಭಾಷೆ (maatrubhaashe)",
+                "english": "mother tongue "
+            },
+            {
+                "kannada": "ಊರು (uuru)",
+                "english": "native place/hometown "
+            }
+        ],
+        "notes": [
+            "namaskaara is used irrespective of the time of the day. ",
+            "In Kannada, sentences can be made without copula verbs like is, am, are. ",
+            "No gender distinction in third person hon. singular and plural forms. ",
+            "yaaru - who (human interrogative marker). ",
+            "eenu - what (non-human interrogative marker). ",
+            "yaavudu - which one (non-human interrogative marker). "
+        ],
+        "exercises": [
+            {
+                "type": "question",
+                "kannada": "ನೀವು ಯಾರು? (niivu yaaru?)",
+                "english_prompt": "Who are you? "
+            },
+            {
+                "type": "question",
+                "kannada": "ಅವರು ಯಾರು? (avaru yaaru?)",
+                "english_prompt": "Who is he/she (remote)? "
+            },
+            {
+                "type": "question",
+                "kannada": "ಇವರ ಹೆಸರು ಏನು? (ivara hesaru eenu?)",
+                "english_prompt": "What is his/her (proximate) name? "
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮ್ಮ ಸ್ನೇಹಿತರು ಯಾರು? (nimma sneehitaru yaaru?)",
+                "english_prompt": "Who are your friends? "
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮ್ಮ ಕಾಲೇಜು ಯಾವುದು? (nimma college yaavudu?)",
+                "english_prompt": "Which is your college? "
+            },
+            {
+                "type": "question",
+                "kannada": "ಅವರ ಮಾತೃಭಾಷೆ ಯಾವುದು? (avara maatrubhaashe yaavudu?)",
+                "english_prompt": "Which is his/her (remote) mother tongue? "
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "ಪಾಠ ೨: ನೀವು ಚೆನ್ನಾಗಿದ್ದೀರಾ? (paaTha 2: niivu cennaagiddiiraa? - Are you fine?)",
+        "source_pdf_page_start": 3,
+        "source_pdf_page_end": 3,
+        "dialogue": [
+            {
+                "kannada": "ಶ್ರೀನಿವಾಸ್ (Srinivas): ನಮಸ್ಕಾರ ಪ್ರಸಾದ್. ಬನ್ನಿ. ಕುಳಿತುಕೊಳ್ಳಿ. ನೀವು ಚೆನ್ನಾಗಿದ್ದೀರಾ? (namaskaara Prasad. banni. kuutkoLLi. niivu cennaagiddiiraa?)",
+                "english": "Namaskara Prasad. Please come. Please be seated. Are you fine/OK? "
+            },
+            {
+                "kannada": "ಪ್ರಸಾದ್ (Prasad): ನಮಸ್ಕಾರ ಶ್ರೀನಿವಾಸ್. ನಾನು ಚೆನ್ನಾಗಿದ್ದೀನಿ. (namaskaara Srinivas. naanu cennaagiddiini.)",
+                "english": "Namaskara Srinivas. I am fine. "
+            },
+            {
+                "kannada": "ಪ್ರಸಾದ್: ನಿಮ್ಮ ತಂದೆ, ತಾಯಿ ಚೆನ್ನಾಗಿದ್ದಾರಾ? (nimma tande, taayi cennaagiddaaraa?)",
+                "english": "How are your father, mother? "
+            },
+            {
+                "kannada": "ಶ್ರೀನಿವಾಸ್: ನನ್ನ ತಂದೆ ಮತ್ತು ತಾಯಿ ಚೆನ್ನಾಗಿದ್ದಾರೆ. (nanna tande mattu taayi cennaagiddaare.)",
+                "english": "My father and mother are fine. "
+            },
+            {
+                "kannada": "ಶ್ರೀನಿವಾಸ್: ಇವತ್ತು ಹವಾ ಚೆನ್ನಾಗಿದೆಯಾ? (ivattu havaa cennaagideyaa?)",
+                "english": "Is the weather fine today? "
+            },
+            {
+                "kannada": "ಪ್ರಸಾದ್: ಇವತ್ತು ಹವಾ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ. (ivattu havaa tumbaa cennaagide.)",
+                "english": "Today, weather is very fine. "
+            },
+            {
+                "kannada": "ಶ್ರೀನಿವಾಸ್: ಆ ಸಿನಿಮಾ ಚೆನ್ನಾಗಿದೆಯಾ? (aa cinema cennaagideyaa?)",
+                "english": "Is that cinema good? "
+            },
+            {
+                "kannada": "ಪ್ರಸಾದ್: ಆ ಸಿನಿಮಾ ಚೆನ್ನಾಗಿಲ್ಲ. (aa cinema cennaagilla.)",
+                "english": "That cinema is not good. "
+            },
+            {
+                "kannada": "ಶ್ರೀನಿವಾಸ್: ಏನು ಸಮಾಚಾರ/ವಿಶೇಷ? (eenu samaacaara/viSeesha?)",
+                "english": "What is the news/special? "
+            },
+            {
+                "kannada": "ಪ್ರಸಾದ್: ಸಮಾಚಾರ/ವಿಶೇಷ ಏನೂ ಇಲ್ಲ. (samaacaara/viSeesha eenuu illa.)",
+                "english": "No news/nothing special. "
+            }
+        ],
+        "vocabulary": [
+            {
+                "kannada": "ಚೆನ್ನಾಗಿದ್ದೀರಾ? (cennaagiddiiraa?)",
+                "english": "Are you fine/OK? "
+            },
+            {
+                "kannada": "ಚೆನ್ನಾಗಿದ್ದೀನಿ (cennaagiddiini)",
+                "english": "I am fine "
+            },
+            {
+                "kannada": "ಚೆನ್ನಾಗಿದೆಯಾ? (cennaagideyaa?)",
+                "english": "Is it/that fine? (for non-human) "
+            },
+            {
+                "kannada": "ಸಮಾಚಾರ (samaachaara)",
+                "english": "news "
+            },
+            {
+                "kannada": "ವಿಶೇಷ (viSeesha)",
+                "english": "special "
+            },
+            {
+                "kannada": "ಹವಾ (havaa)",
+                "english": "weather "
+            },
+            {
+                "kannada": "ಮತ್ತು (mattu)",
+                "english": "and "
+            },
+            {
+                "kannada": "ಬನ್ನಿ (banni)",
+                "english": "please come "
+            },
+            {
+                "kannada": "ಕುಳಿತುಕೊಳ್ಳಿ (kuutkoLLi)",
+                "english": "please be seated "
+            },
+            {
+                "kannada": "ಏನೂ ಇಲ್ಲ (eenuu illa)",
+                "english": "nothing (non-human) "
+            },
+            {
+                "kannada": "ಯಾರೂ ಇಲ್ಲ (yaaruu illa)",
+                "english": "nobody is there (human) "
+            },
+            {
+                "kannada": "ತುಂಬಾ (tumba)",
+                "english": "very "
+            },
+            {
+                "kannada": "ತಂದೆ/ಅಪ್ಪ (tande/appa)",
+                "english": "father "
+            },
+            {
+                "kannada": "ತಾಯಿ/ಅಮ್ಮ (taayi/amma)",
+                "english": "mother "
+            },
+            {
+                "kannada": "ಅಣ್ಣ (aNNa)",
+                "english": "elder brother "
+            },
+            {
+                "kannada": "ತಮ್ಮ (tamma)",
+                "english": "younger brother "
+            },
+            {
+                "kannada": "ಅಕ್ಕ (akka)",
+                "english": "elder sister "
+            },
+            {
+                "kannada": "ತಂಗಿ (tangi)",
+                "english": "younger sister "
+            },
+            {
+                "kannada": "ಇವತ್ತು (ivattu)",
+                "english": "today "
+            },
+            {
+                "kannada": "ನಾಳೆ (naaLe)",
+                "english": "tomorrow "
+            },
+            {
+                "kannada": "ನಿನ್ನೆ (ninne)",
+                "english": "yesterday "
+            }
+        ],
+        "notes": [
+            "cennaagiddiiraa? - usual way of enquiring about health/well-being of a person. ",
+            "cennaagideyaa? - for a non-human being/thing. ",
+            "eenu samaacaara/viSeesha? - usual way of asking about news or special thing. ",
+            "eenuu illa - means nothing worth mentioning. "
+        ],
+        "exercises": [
+            {
+                "type": "question",
+                "kannada": "ನೀವು ಚೆನ್ನಾಗಿದ್ದೀರಾ? (niivu cennaagiddiira?)",
+                "english_prompt": "Are you fine? "
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮ್ಮ ಸ್ನೇಹಿತರು ಚೆನ್ನಾಗಿದ್ದಾರಾ? (nimma sneehitaru cennaagiddaaraa?)",
+                "english_prompt": "Are your friends fine? "
+            },
+            {
+                "type": "question",
+                "kannada": "ಬೆಂಗಳೂರು ಚೆನ್ನಾಗಿದೆಯಾ? (bengaLuuru cennaagideyaa?)",
+                "english_prompt": "Is Bengaluru fine? "
+            },
+            {
+                "type": "question",
+                "kannada": "ಏನು ವಿಶೇಷ? (eenu viSeesha?)",
+                "english_prompt": "What's special? "
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "ಪಾಠ ೩: ನಿಮಗೆ ಏನು ಬೇಕು? (paaTha 3: nimage eenu beeku? - What do you want?)",
+        "source_pdf_page_start": 4,
+        "source_pdf_page_end": 4,
+        "dialogue": [
+            {
+                "kannada": "ಸಪ್ಲೈಯರ್ (Supplier): ನಿಮಗೆ ಏನು ಬೇಕು ಸಾರ್? (nimage eenu beeku saar?)",
+                "english": "What do you want sir? "
+            },
+            {
+                "kannada": "ಕಸ್ಟಮರ್ (Customer): ತಿಂಡಿ ಏನೇನು ಇದೆ? (tinDi eneenu ide?)",
+                "english": "What dishes are there? "
+            },
+            {
+                "kannada": "ಸಪ್ಲೈಯರ್: ಇಡ್ಲಿ, ವಡೆ, ದೋಸೆ ಮತ್ತು ಚಪಾತಿ ಇದೆ. (iDli, vaDe, doose mattu chapaati ide.)",
+                "english": "Idli, vade, dose and chapaati are there. "
+            },
+            {
+                "kannada": "ಕಸ್ಟಮರ್: ಇಡ್ಲಿ ಬಿಸಿ ಇದೆಯಾ? (iDli bisi ideyaa?)",
+                "english": "Is idli hot? "
+            },
+            {
+                "kannada": "ಸಪ್ಲೈಯರ್: ಹೌದು. ಇಡ್ಲಿ ತುಂಬಾ ಬಿಸಿ ಇದೆ. (haudu. iDli tumbaa bisi ide.)",
+                "english": "Yes. Idli is very hot. "
+            },
+            {
+                "kannada": "ಗ್ರಾಹಕ 'ಎ' (A): ನನಗೆ ಎರಡು ಇಡ್ಲಿ ಬೇಕು. (nanage eraDu iDli beeku.)",
+                "english": "I want two idlis. "
+            },
+            {
+                "kannada": "ಸಪ್ಲೈಯರ್: ನಿಮಗೆ ವಡೆ ಬೇಕಾ? (nimage vaDe beekaa?)",
+                "english": "Do you want vade? "
+            },
+            {
+                "kannada": "ಗ್ರಾಹಕ 'ಎ': ವಡೆ ಬೇಡ. ಎರಡು ಇಡ್ಲಿ ಸಾಕು. (vaDe beeDa. eraDu iDli saaku.)",
+                "english": "I don't want vade. Two idlis are enough. "
+            }
+        ],
+        "vocabulary": [
+            {
+                "kannada": "ಬೇಕು (beeku)",
+                "english": "want "
+            },
+            {
+                "kannada": "ಬೇಡ (beeDa)",
+                "english": "don't want "
+            },
+            {
+                "kannada": "ತಿಂಡಿ (tinDi)",
+                "english": "eatables/snacks "
+            },
+            {
+                "kannada": "ಇದೆ (ide)",
+                "english": "is "
+            },
+            {
+                "kannada": "ಬಿಸಿ (bisi)",
+                "english": "hot "
+            },
+            {
+                "kannada": "ತಣ್ಣಗೆ (taNNage)",
+                "english": "cold (for things) "
+            },
+            {
+                "kannada": "ಹೌದು (havdu)",
+                "english": "yes "
+            },
+            {
+                "kannada": "ಸ್ವಲ್ಪ (svalpa)",
+                "english": "little "
+            },
+            {
+                "kannada": "ಎಷ್ಟು (eshTu)",
+                "english": "how much/how many "
+            },
+            {
+                "kannada": "ಸಾಕು (saaku)",
+                "english": "enough "
+            },
+            {
+                "kannada": "ಮನೆ (mane)",
+                "english": "house "
+            },
+            {
+                "kannada": "ಹತ್ತಿರ (hattira)",
+                "english": "near "
+            },
+            {
+                "kannada": "ಬಾಡಿಗೆ (baaDige)",
+                "english": "rent "
+            },
+            {
+                "kannada": "ತಿಂಗಳು (tingaLu)",
+                "english": "month "
+            }
+        ],
+        "notes": [
+            "ಇಲ್ಲ (illa) - no (negation of existence) ",
+            "ಅಲ್ಲ (alla) - not (negation of a statement) "
+        ],
+        "exercises": [
+            {
+                "type": "question",
+                "kannada": "ನಿಮಗೆ ಒಂದು ಚಪಾತಿ ಸಾಕ? (nimage ondu caapaati saakaa?)",
+                "english_prompt": "Is one chapati enough for you? "
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮಗೆ ಕಾಫಿ ಬೇಕಾ? (nimage coffee beekaa?)",
+                "english_prompt": "Do you want coffee? (tea/doose/iDli/...) "
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮ್ಮ ಮನೆಯ ಹತ್ತಿರ ಏನು ಇದೆ? (nimma maneya hattira eenu ide?)",
+                "english_prompt": "What is near your house? "
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "title": "ಪಾಠ ೪: ನಿಮಗೆ ಕನ್ನಡ ಗೊತ್ತಾ? (paaTha 4: nimage kannaDa gottaa? - Do you know Kannada?)",
+        "source_pdf_page_start": 5,
+        "source_pdf_page_end": 5,
+        "dialogue": [
+            {
+                "kannada": "ಎ: ನಿಮಗೆ ಕನ್ನಡ ಗೊತ್ತಾ? (A: nimage kannaDa gottaa?)",
+                "english": "Do you know Kannada?"
+            },
+            {
+                "kannada": "ಬಿ: ಹೌದು. ನನಗೆ ಕನ್ನಡ ಚೆನ್ನಾಗಿ ಗೊತ್ತು. ಅದು ನನ್ನ ಮಾತೃಭಾಷೆ. ನಿಮಗೆ ಕನ್ನಡ ಗೊತ್ತಾ? (B: haudu. nanage kannaDa cennaagi gottu. adu nanna maatrubhaashe. nimage kannaDa gottaa?)",
+                "english": "Yes. I know Kannada very well. It is my mother tongue. Do you know Kannada?"
+            },
+            {
+                "kannada": "ಎ: ನನಗೆ ಕನ್ನಡ ಗೊತ್ತಿಲ್ಲ. ನನಗೆ ಹಿಂದಿ ಚೆನ್ನಾಗಿ ಗೊತ್ತು. ಅದು ನನ್ನ ಮಾತೃಭಾಷೆ. (A: nanage kannaDa gottilla. nanage hindi cennaagi gottu. adu nanna maatrubhaashe.)",
+                "english": "I don't know Kannada. I know Hindi very well. It is my mother tongue."
+            },
+            {
+                "kannada": "ಬಿ: ಹೌದಾ? ತುಂಬಾ ಸಂತೋಷ. ಕನ್ನಡ ತುಂಬಾ ಸುಂದರ ಭಾಷೆ, ಸುಲಭ ಭಾಷೆ, ಸರಳ ಭಾಷೆ, ಮಧುರ ಭಾಷೆ, ಮತ್ತು ಪ್ರಾಚೀನ ಭಾಷೆ. (B: haudaa? tumba santoosha. kannaDa tumba sundara bhaaashe, sulabha bhaashe, saraLa bhaashe, madhura bhaashe, mattu praaciina bhaashe.)",
+                "english": "Is it? Very glad/happy. Kannada is a very beautiful language, easy language, simple language, sweet language, and an ancient language."
+            },
+            {
+                "kannada": "ಎ: ಹೌದಾ! ನಿಮಗೆ ಯಾವ ಯಾವ ಭಾಷೆ ಗೊತ್ತು? (A: haudaa! nimage yaava yaava bhaashe gottu?)",
+                "english": "Is it so! Which are the languages you know?"
+            },
+            {
+                "kannada": "ಬಿ: ನನಗೆ ಕನ್ನಡ ಚೆನ್ನಾಗಿ ಮಾತಾಡೋಕೆ ಗೊತ್ತು, ಇಂಗ್ಲಿಷ್ ಸುಮಾರಾಗಿ ಮಾತಾಡೋಕೆ ಗೊತ್ತು ಮತ್ತು ಹಿಂದಿ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಮಾತಾಡೋಕೆ ಗೊತ್ತು. (B: nanage kannaDa cennaagi maataaDooke gottu, English sumaaragi maataaDooke gottu mattu, hindi svalpa svalpa maataaDooke gottu.)",
+                "english": "I know Kannada to speak nicely, English to speak moderately, and Hindi to speak little."
+            },
+            {
+                "kannada": "ಎ: ನಿಮಗೆ ಹಿಂದಿ ಓದೋಕೆ ಮತ್ತು ಬರೆಯೋಕೆ ಗೊತ್ತಾ? (A: nimage hindi oodooke mattu bariyooke gottaa?)",
+                "english": "Do you know reading and writing Hindi?"
+            },
+            {
+                "kannada": "ಬಿ: ನನಗೆ ಹಿಂದಿ ಓದೋಕೆ ಮತ್ತು ಬರೆಯೋಕೆ ಗೊತ್ತಿಲ್ಲ. (B: nanage hindi oodooke mattu bariyooke gottilla.)",
+                "english": "I don't know reading and writing Hindi."
+            }
+        ],
+        "vocabulary": [
+            {
+                "kannada": "ಗೊತ್ತು (gottu)",
+                "english": "know"
+            },
+            {
+                "kannada": "ಗೊತ್ತಿಲ್ಲ (gottilla)",
+                "english": "don't know"
+            },
+            {
+                "kannada": "ಚೆನ್ನಾಗಿ (cennaagi)",
+                "english": "nicely/to good extent"
+            },
+            {
+                "kannada": "ಸುಮಾರಾಗಿ (sumaaraagi)",
+                "english": "so so/to some extent/average"
+            },
+            {
+                "kannada": "ಆದರೆ (aadare)",
+                "english": "but"
+            },
+            {
+                "kannada": "ಯಾವ (yaava)",
+                "english": "which"
+            },
+            {
+                "kannada": "ಸುಲಭ (sulabha)",
+                "english": "easy"
+            },
+            {
+                "kannada": "ಇಷ್ಟ (ishTa)",
+                "english": "like"
+            },
+            {
+                "kannada": "ಮಾತಾಡೋಕೆ (maataaDooke)",
+                "english": "to speak"
+            },
+            {
+                "kannada": "ಓದೋಕೆ (oodooke)",
+                "english": "to read"
+            },
+            {
+                "kannada": "ಬರೆಯೋಕೆ (bareyooke)",
+                "english": "to write"
+            },
+            {
+                "kannada": "ಕಲಿಯೋಕೆ (kaliyooke)",
+                "english": "to learn"
+            }
+        ],
+        "notes": [
+            "beeku > beekaa?; santoosha > santooshaanaa?; raste > rasteenaa?; nadi > nadiinaa?"
+        ],
+        "exercises": [
+            {
+                "type": "question",
+                "kannada": "ನಿಮಗೆ ಯಾವ ಯಾವ ಭಾಷೆ ಗೊತ್ತು? (nimage yaava yaava bhaashe gottu?)",
+                "english_prompt": "Which languages do you know?"
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮಗೆ ಕನ್ನಡ ಮಾತಾಡೋಕೆ ಚೆನ್ನಾಗಿ ಗೊತ್ತಾ? ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಗೊತ್ತಾ? (nimage kannaDa mataaDooke cennaagi gottaa? svalpa, svalpa gottaa?)",
+                "english_prompt": "Do you know how to speak Kannada well or a little?"
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮಗೆ ಎಷ್ಟು ಭಾಷೆ ಗೊತ್ತು? (nimage eshTu bhaashe gottu?)",
+                "english_prompt": "How many languages do you know?"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "title": "ಪಾಠ ೫: ನನಗೆ ಮೇಷ್ಟ್ರ ಕೆಲಸ ಇಷ್ಟ (paaTha 5: nanage meeshTra kelasa ishTa - I like teacher's job)",
+        "source_pdf_page_start": 6,
+        "source_pdf_page_end": 6,
+        "dialogue": [
+            {
+                "kannada": "ಎ: ನಿಮಗೆ ಎಂಜಿನಿಯರ್ ಕೆಲಸ ಇಷ್ಟಾನಾ, ಅಥವಾ ಮೇಷ್ಟ್ರ ಕೆಲಸ ಇಷ್ಟಾನಾ? (A: nimage engineer kelasa ishTaanaa, athava meeshTra kelasa ishTaanaa?)",
+                "english": "Do you like engg. profession, or teacher’s profession?"
+            },
+            {
+                "kannada": "ಬಿ: ನನಗೆ ಎಂಜಿನಿಯರ್ ಕೆಲಸ ಇಷ್ಟ. ಮೇಷ್ಟ್ರ ಕೆಲಸ ಇಷ್ಟ ಇಲ್ಲ. (B: nanage engineer kelasa ishTa. meesTra kelasa ishTa illa.)",
+                "english": "I like engg. profession. I don’t like teacher’s profession."
+            },
+            {
+                "kannada": "ಎ: ಮೇಷ್ಟ್ರ ಕೆಲಸ ಯಾಕೆ ಇಷ್ಟ ಇಲ್ಲ? (A: meeshTra kelasa yaake ishTa illa?)",
+                "english": "Why do you not like teacher’s job?"
+            },
+            {
+                "kannada": "ಬಿ: ಯಾಕೆ ಅಂದರೆ ಮೇಷ್ಟ್ರ ಕೆಲಸ ಕಷ್ಟ. ನಿಮಗೆ ಮೇಷ್ಟ್ರ ಕೆಲಸ ಇಷ್ಟಾನಾ? (B: yaake andare meeshTra kelasa kashTa. nimage meesTra kelasa ishTaanaa?)",
+                "english": "Because, teacher’s job is difficult. Do you like teacher’s job?"
+            },
+            {
+                "kannada": "ಎ: ಹೌದು. ನನಗೆ ಮೇಷ್ಟ್ರ ಕೆಲಸ ತುಂಬಾ ಇಷ್ಟ. ಯಾಕೆ ಅಂದರೆ ನನಗೆ ವಿದ್ಯಾರ್ಥಿಗಳು ಇಷ್ಟ. (A: haudu. nanage meeshTra kelasa tumbaa ishTa. yaake andare nanage vidyaarthigaLu ishTa.)",
+                "english": "Yes. I like teacher’s job very much. Because I like students."
+            },
+            {
+                "kannada": "ಬಿ: ನಿಮಗೆ ಕನ್ನಡ ಇಷ್ಟಾನಾ? ಇಂಗ್ಲಿಷ್ ಇಷ್ಟಾನಾ? (B: nimage kannaDa ishTaanaa? English ishTaanaa?)",
+                "english": "Do you like Kannada or English?"
+            },
+            {
+                "kannada": "ಎ: ನನಗೆ ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಎರಡೂ ಇಷ್ಟ. ಆದರೆ ಕನ್ನಡ ಜಾಸ್ತಿ ಇಷ್ಟ. (A: nanage kannaDa mattu english eraDuu ishta. aadare kannaDa jaasti ishTa.)",
+                "english": "I like both Kannada and English. But I like Kannada more."
+            },
+            {
+                "kannada": "ಬಿ: ನಿಮಗೆ ನಿಮ್ಮ ತಾಯಿ ಇಷ್ಟಾನಾ, ಅಥವಾ ನಿಮ್ಮ ತಂದೆ ಇಷ್ಟಾನಾ? (B: nimage nimma taayi ishTaanaa, athava nimma tande ishTaanaa?)",
+                "english": "Do you like your mother or your father?"
+            },
+            {
+                "kannada": "ಎ: ನನಗೆ ನಮ್ಮ ತಾಯಿ ಮತ್ತು ತಂದೆ ಇಬ್ಬರೂ ಇಷ್ಟ. (A: nanage namma taayi mattu tande ibbaruu ishTa.)",
+                "english": "I like both my mother and father."
+            }
+        ],
+        "vocabulary": [
+            {
+                "kannada": "ಕೆಲಸ (kelasa)",
+                "english": "job/profession/work"
+            },
+            {
+                "kannada": "ಮೇಷ್ಟ್ರು (meeshTru)",
+                "english": "teacher"
+            },
+            {
+                "kannada": "ಒಂದು (ondu)",
+                "english": "one"
+            },
+            {
+                "kannada": "ಒಬ್ಬರು (obbaru)",
+                "english": "one person (human)"
+            },
+            {
+                "kannada": "ಎರಡು (eraDu)",
+                "english": "two"
+            },
+            {
+                "kannada": "ಇಬ್ಬರು (ibbaru)",
+                "english": "two persons"
+            },
+            {
+                "kannada": "ಎರಡೂ (eraDuu)",
+                "english": "both (non-human)"
+            },
+            {
+                "kannada": "ಇಬ್ಬರೂ (ibbaruu)",
+                "english": "both (human)"
+            },
+            {
+                "kannada": "ಇಷ್ಟ (ishTa)",
+                "english": "like"
+            },
+            {
+                "kannada": "ಆಟ (aaTa)",
+                "english": "game"
+            },
+            {
+                "kannada": "ಯಾಕೆ ಅಂದರೆ (yaake andare)",
+                "english": "why because"
+            },
+            {
+                "kannada": "ಕಷ್ಟ (kashTa)",
+                "english": "difficult"
+            }
+        ],
+        "notes": [
+            "Certain verbs and their negative forms do not take tense and personal markers like regular verbs: (eg: nanage niiru beeku; nimage eraDu iDli saakaa?; nanage kannaDa gottu; naayige haalu ishTa)",
+            "Generally beeDi is used as negative form of beeku. It is hon. singular/polite/plural form.",
+            "-ge is the dative case marker which denotes to or for as follows: naanu > nanage; naavu > namage; niivu > nimage; avaru > avarige",
+            "All negative forms of the verbs and nouns in the interrogative forms will take -v as addition with –aa; (eg: beeDa > beeDvaa?; gottilla > gottilvaa? alla > alvaa?)"
+        ],
+        "exercises": [
+            {
+                "type": "question",
+                "kannada": "ನಿಮಗೆ ಯಾವ ಆಟ ಇಷ್ಟ? (nimage yaava aaTa ishTa?)",
+                "english_prompt": "Which game do you like?"
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮಗೆ ಕನ್ನಡ ಯಾಕೆ ಇಷ್ಟ? (nimage kannaDa yaake ishTa?)",
+                "english_prompt": "Why do you like Kannada?"
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮಗೆ ಜಿಲೇಬಿ ಬೇಡ್ವಾ? (nimage jileebi beeDvaa?)",
+                "english_prompt": "Don't you want Jalebi?"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "title": "ಪಾಠ ೬: ಒಳ್ಳೆಯ ಕಾಲೇಜು (paaTha 6: oLLeya college - Good College)",
+        "source_pdf_page_start": 7,
+        "source_pdf_page_end": 7,
+        "dialogue": [
+            {
+                "kannada": "ಎ: ಬೆಂಗಳೂರಲ್ಲಿ ಒಳ್ಳೆಯ ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು ಯಾವುದು? (A: bengaLuuralli oLLeya engg. college yaavudu?)",
+                "english": "In Bangalore, which is the good engineering college?"
+            },
+            {
+                "kannada": "ಬಿ: ಬೆಂಗಳೂರಲ್ಲಿ ಆರ್ ವಿ ಸಿ ಇ (RVCE) ಒಳ್ಳೆಯ ಕಾಲೇಜು. (B: bengaLuuralli RVCE oLLeya college.)",
+                "english": "In Bangalore, RVCE is a good college."
+            },
+            {
+                "kannada": "ಎ: ಅದು ಹೊಸ ಕಾಲೇಜಾ ಅಥವಾ ಹಳೆಯ ಕಾಲೇಜಾ? (A: adu hosa collegeaa athava haLeya collegeaa?)",
+                "english": "Is it a new college or an old college?"
+            },
+            {
+                "kannada": "ಬಿ: ಅದು ತುಂಬಾ ಹಳೆಯ ಕಾಲೇಜು. (B: adu tumba haLeya college.)",
+                "english": "It is very old college."
+            },
+            {
+                "kannada": "ಎ: ಅದು ಚಿಕ್ಕ ಕಾಲೇಜಾ? ಅಥವಾ ದೊಡ್ಡ ಕಾಲೇಜಾ? (A: adu cikka collegeaa? athava doDDa collegeaa?)",
+                "english": "Is it a small college or a big college?"
+            },
+            {
+                "kannada": "ಬಿ: ಅದು ದೊಡ್ಡ ಕಾಲೇಜು. (B: adu doDDa college.)",
+                "english": "It is a big college."
+            },
+            {
+                "kannada": "ಎ: ಕಾಲೇಜು ವಾತಾವರಣ ಚೆನ್ನಾಗಿದೆಯಾ? (A: college vaataavaraNa cennaagideyaa?)",
+                "english": "Is the environment of the college nice?"
+            },
+            {
+                "kannada": "ಬಿ: ಹೌದು, ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ. (B: haudu, tumba cennaagide.)",
+                "english": "Yes, it is very fine/nice."
+            },
+            {
+                "kannada": "ಎ: ಅಧ್ಯಾಪಕರು ಚೆನ್ನಾಗಿದ್ದಾರಾ? (A: adhyaapakaru cennaagiddaaraa?)",
+                "english": "Are the teachers nice?"
+            },
+            {
+                "kannada": "ಬಿ: ಹೌದು, ಅಧ್ಯಾಪಕರು ಕೂಡ ತುಂಬಾ ಚೆನ್ನಾಗಿದ್ದಾರೆ. (B: haudu, adhyaapakaru kuuDa tumbaa cennaagiddaare.)",
+                "english": "Yes, teachers are also very good."
+            },
+            {
+                "kannada": "ಎ: ಹೌದಾ! ತುಂಬಾ ಸಂತೋಷ. ಬೆಂಗಳೂರು ಎಂತಹ ನಗರ? (A: haudaa! tumbaa santoosha. bengaLuuru entaha nagara?)",
+                "english": "Yes, very glad. What type/kind of a city is Bangalore?"
+            },
+            {
+                "kannada": "ಬಿ: ಬೆಂಗಳೂರು ತುಂಬಾ ಸುಂದರ ನಗರ. (B: bengaLuuru tumba sundara nagara.)",
+                "english": "Bangalore is a very beautiful city."
+            }
+        ],
+        "vocabulary": [
+            {
+                "kannada": "ಒಳ್ಳೆಯ (oLLeya)",
+                "english": "good"
+            },
+            {
+                "kannada": "ಕೆಟ್ಟ (keTTa)",
+                "english": "bad"
+            },
+            {
+                "kannada": "ಚಿಕ್ಕ (cikka)",
+                "english": "small"
+            },
+            {
+                "kannada": "ದೊಡ್ಡ (doDDa)",
+                "english": "big"
+            },
+            {
+                "kannada": "ಹೊಸ (hosa)",
+                "english": "new"
+            },
+            {
+                "kannada": "ಹಳೆಯ (haLeya)",
+                "english": "old"
+            },
+            {
+                "kannada": "ವಾತಾವರಣ (vaataavaraNa)",
+                "english": "environment/atmosphere"
+            },
+            {
+                "kannada": "ಕೂಡ (kuuDa)",
+                "english": "also"
+            },
+            {
+                "kannada": "ಬಹಳ (bahaLa)",
+                "english": "many"
+            },
+            {
+                "kannada": "ಎಂತಹ (entaha)",
+                "english": "what type of"
+            },
+            {
+                "kannada": "ದೇಶ (deeSa)",
+                "english": "country"
+            },
+            {
+                "kannada": "ರಾಜ್ಯ (raajya)",
+                "english": "state"
+            },
+            {
+                "kannada": "ಪುಸ್ತಕ (pustaka)",
+                "english": "book"
+            },
+            {
+                "kannada": "ನದಿ (nadi)",
+                "english": "river"
+            }
+        ],
+        "notes": [
+            "oLLeya, keTTa, hosa, haLeya – are qualitative adjectives.",
+            "doDDa, chikka – are quantitative adjectives.",
+            "tumba – is an intensifier.",
+            "entaha – is a qualitative interrogative adjective."
+        ],
+        "exercises": [
+            {
+                "type": "question",
+                "kannada": "ಭಾರತ ಎಂತಹ ದೇಶ? (bhaarata entaha deeSa?)",
+                "english_prompt": "What kind of country is India?"
+            },
+            {
+                "type": "question",
+                "kannada": "ಕಾವೇರಿ ನದಿ ಚಿಕ್ಕ ನದಿನಾ? (kaaveeri nadi cikka nadiinaa?)",
+                "english_prompt": "Is Kaveri river a small river?"
+            },
+            {
+                "type": "question",
+                "kannada": "ನಿಮ್ಮ ಕನ್ನಡ ತರಗತಿ ಚೆನ್ನಾಗಿದೆಯಾ? (nimma kannaDa taragati cennaagideyaa?)",
+                "english_prompt": "Is your Kannada class good?"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "title": "ಪಾಠ ೭: ದೈನಂದಿನ ಅವಶ್ಯಕ ವಾಕ್ಯಗಳು (paaTha 7: dainandina avaSyaka vaakyagaLu - Daily Survival Phrases)",
+        "source_pdf_page_start": 0,
+        "source_pdf_page_end": 0,
+        "dialogue": [
+            {
+                "kannada": "ಎ: ಇದು ಎಷ್ಟು? (A: idu eshTu?)",
+                "english": "How much is this?"
+            },
+            {
+                "kannada": "ಎ: ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ. (A: svalpa kaDime maaDi.)",
+                "english": "Please reduce it a little. (Bargaining)"
+            },
+            {
+                "kannada": "ಎ: ಬಸ್ ಸ್ಟಾಪ್ ಎಲ್ಲಿದೆ? (A: bus stop ellide?)",
+                "english": "Where is the bus stop?"
+            },
+            {
+                "kannada": "ಎ: ನನಗೆ ಕನ್ನಡ ಗೊತ್ತಿಲ್ಲ. (A: nanage kannaDa gottilla.)",
+                "english": "I don't know Kannada."
+            },
+            {
+                "kannada": "ಎ: ನೀವು ಇಂಗ್ಲಿಷ್ ಮಾತಾಡ್ತೀರಾ? (A: niivu english maataaDtiiraa?)",
+                "english": "Do you speak English?"
+            },
+            {
+                "kannada": "ಎ: ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ. (A: dayaviTTu nidhaanavaagi maataaDi.)",
+                "english": "Please speak slowly."
+            },
+            {
+                "kannada": "ಎ: ಊಟ ಆಯ್ತಾ? (A: uuTa aaythaa?)",
+                "english": "Had your lunch/dinner?"
+            }
+        ],
+        "vocabulary": [
+            {
+                "kannada": "ಹೌದು (haudu)",
+                "english": "yes"
+            },
+            {
+                "kannada": "ಇಲ್ಲ (illa)",
+                "english": "no"
+            },
+            {
+                "kannada": "ಧನ್ಯವಾದಗಳು (dhanyavaadagaLu)",
+                "english": "thank you"
+            },
+            {
+                "kannada": "ದಯವಿಟ್ಟು (dayaviTTu)",
+                "english": "please"
+            },
+            {
+                "kannada": "ಕ್ಷಮಿಸಿ (kshamisi)",
+                "english": "sorry/excuse me"
+            },
+            {
+                "kannada": "ನೀರು (niiru)",
+                "english": "water"
+            },
+            {
+                "kannada": "ಊಟ (uuTa)",
+                "english": "food/meal"
+            },
+            {
+                "kannada": "ಹೋಗೋಣ (hoogooNa)",
+                "english": "let's go"
+            }
+        ],
+        "notes": [
+            "These sentences are sourced from high-frequency phrase lists for surviving in Bangalore.",
+            "'uuTa aaythaa?' is practically a greeting in Kannada, much like 'how are you?'"
+        ],
+        "exercises": [
+            {
+                "type": "question",
+                "kannada": "ನೀವು ಇಂಗ್ಲಿಷ್ ಮಾತಾಡ್ತೀರಾ? (niivu english maataaDtiiraa?)",
+                "english_prompt": "Translate 'Do you speak English?'"
+            },
+            {
+                "type": "question",
+                "kannada": "ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ. (dayaviTTu nidhaanavaagi maataaDi.)",
+                "english_prompt": "Translate 'Please speak slowly.'"
+            }
+        ]
+    }
+]

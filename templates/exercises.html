@@ -3,27 +3,324 @@
 {% block title %}Exercises - {{ lesson.title }}{% endblock %}
 
 {% block content %}
-<h1 class="kannada-font">ಅಭ್ಯಾಸಗಳು (Exercises)</h1>
-<h3>{{ lesson.title }}</h3>
+<style>
+    /* Duolingo style gamification CSS */
+    .game-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+    
+    .close-btn {
+        background: none;
+        border: none;
+        color: var(--text-muted);
+        cursor: pointer;
+        padding: 10px;
+    }
+    
+    .progress-bar-container {
+        flex: 1;
+        height: 16px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 8px;
+        margin: 0 20px;
+        overflow: hidden;
+    }
+    
+    .progress-bar {
+        height: 100%;
+        background: var(--accent);
+        width: 0%;
+        transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        border-radius: 8px;
+    }
+    
+    .challenge-container {
+        min-height: 300px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        animation: fadeUp 0.3s ease-out;
+    }
+    
+    .prompt-text {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 30px;
+        color: var(--text-main);
+    }
+    
+    .typing-input {
+        width: 100%;
+        padding: 16px 20px;
+        font-size: 1.2rem;
+        background: rgba(0,0,0,0.2);
+        border: 2px solid rgba(255,255,255,0.1);
+        border-radius: 12px;
+        color: white;
+        outline: none;
+        transition: all 0.2s;
+        font-family: inherit;
+    }
+    
+    .typing-input:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.2);
+    }
+    
+    .bottom-panel {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 24px 0;
+        background: var(--bg-color);
+        border-top: 1px solid var(--glass-border);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 1000;
+    }
+    
+    .bottom-panel.state-correct {
+        background: #0f2e1e;
+        border-top-color: #10b981;
+    }
+    
+    .bottom-panel.state-incorrect {
+        background: #3e121a;
+        border-top-color: #ef4444;
+    }
+    
+    .panel-content {
+        max-width: 1000px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 40px;
+    }
+    
+    .feedback-message {
+        display: none;
+        flex-direction: column;
+    }
+    
+    .state-correct .feedback-message.correct { display: flex; }
+    .state-incorrect .feedback-message.incorrect { display: flex; }
+    
+    .feedback-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 4px;
+    }
+    
+    .state-correct .feedback-title { color: #10b981; }
+    .state-incorrect .feedback-title { color: #ef4444; }
+    
+    .feedback-detail {
+        color: #f8fafc;
+        font-size: 1.1rem;
+    }
+    
+    .action-btn {
+        padding: 14px 32px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        border-radius: 12px;
+        border: none;
+        cursor: pointer;
+        transition: all 0.2s;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    
+    .btn-check {
+        background: var(--primary);
+        color: white;
+    }
+    .btn-check:hover { background: var(--primary-hover); transform: translateY(-2px); }
+    .btn-check:disabled { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.3); cursor: not-allowed; transform: none; }
+    
+    .state-correct .action-btn { background: #10b981; color: #022c22; }
+    .state-incorrect .action-btn { background: #ef4444; color: #450a0a; }
+    
+    .end-screen {
+        display: none;
+        text-align: center;
+        padding: 40px 20px;
+    }
+</style>
 
-<div style="margin-bottom: 25px;">
-    <a class="button button-secondary" href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}">Back to Lesson</a>
+<div id="game-view">
+    <div class="game-header">
+        <button class="close-btn" onclick="window.location.href='{{ url_for('lesson_detail', lesson_id=lesson.id) }}'">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progress"></div>
+        </div>
+    </div>
+    
+    <div class="challenge-container" id="challenge-container">
+        <h2 style="color: var(--text-muted); font-size: 1.2rem; font-weight: 500; margin-bottom: 10px;">Type the Kannada transliteration</h2>
+        <div class="prompt-text" id="prompt">Loading...</div>
+        <input type="text" class="typing-input" id="answer-input" placeholder="Type your answer here..." autocomplete="off">
+    </div>
 </div>
 
-<div class="card">
-    <p>Try to translate or answer the following questions in Kannada:</p>
-    <ol style="padding-left: 20px;">
-        {% for exercise in lesson.exercises %}
-        <li style="margin-bottom: 25px;">
-            <p class="kannada-text" style="font-size: 1.25em; font-weight: bold; margin-bottom: 5px; color: #28a745;">{{ exercise.kannada }}</p>
-            <p style="color: #666; font-style: italic; margin-top: 0; margin-bottom: 10px;">English cue: {{ exercise.english_prompt }}</p>
-            <input type="text" placeholder="Type your answer here..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 1em; max-width: 500px; box-sizing: border-box;">
-        </li>
-        {% endfor %}
-    </ol>
+<div id="end-screen" class="end-screen">
+    <h1 class="text-gradient" style="font-size: 3rem; margin-bottom: 20px;">Lesson Complete!</h1>
+    <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 40px;">Great job completing the exercises.</p>
+    <a href="{{ url_for('index') }}" class="button">Back to Home</a>
+    <a href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}" class="button button-secondary">Review Lesson</a>
 </div>
 
-<div class="navigation-buttons">
-    <a class="button" href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}">Back to Lesson</a>
+<div class="bottom-panel" id="bottom-panel">
+    <div class="panel-content">
+        <div id="feedback-area">
+            <div class="feedback-message correct">
+                <div class="feedback-title">Correct!</div>
+            </div>
+            <div class="feedback-message incorrect">
+                <div class="feedback-title">Correct solution:</div>
+                <div class="feedback-detail" id="correct-answer-display"></div>
+                <div class="feedback-detail" id="kannada-script-display" style="font-family: 'Noto Sans Kannada', sans-serif; font-size: 1.4rem; color: var(--secondary); margin-top: 5px;"></div>
+            </div>
+        </div>
+        <button class="action-btn btn-check" id="main-btn" disabled>Check</button>
+    </div>
 </div>
+
+<!-- Footer removed from this page for full immersion -->
+<style> .footer { display: none; } .container { margin-bottom: 100px; border: none; background: transparent; box-shadow: none; } nav.navbar { display: none; }</style>
+
+<script>
+    const challenges = {{ challenges_json | safe }};
+    let currentIndex = 0;
+    let currentState = 'typing'; // 'typing', 'checked'
+    
+    const elements = {
+        progress: document.getElementById('progress'),
+        prompt: document.getElementById('prompt'),
+        input: document.getElementById('answer-input'),
+        btn: document.getElementById('main-btn'),
+        panel: document.getElementById('bottom-panel'),
+        correctDisplay: document.getElementById('correct-answer-display'),
+        scriptDisplay: document.getElementById('kannada-script-display'),
+        gameView: document.getElementById('game-view'),
+        endScreen: document.getElementById('end-screen')
+    };
+
+    function sanitize(str) {
+        return str.toLowerCase().replace(/[^a-z0-9]/g, '');
+    }
+
+    function getLevenshteinDistance(a, b) {
+        if (a.length === 0) return b.length;
+        if (b.length === 0) return a.length;
+        const matrix = [];
+        for (let i = 0; i <= b.length; i++) matrix[i] = [i];
+        for (let j = 0; j <= a.length; j++) matrix[0][j] = j;
+        for (let i = 1; i <= b.length; i++) {
+            for (let j = 1; j <= a.length; j++) {
+                if (b.charAt(i - 1) === a.charAt(j - 1)) {
+                    matrix[i][j] = matrix[i - 1][j - 1];
+                } else {
+                    matrix[i][j] = Math.min(
+                        matrix[i - 1][j - 1] + 1, // substitution
+                        Math.min(matrix[i][j - 1] + 1, // insertion
+                        matrix[i - 1][j] + 1) // deletion
+                    );
+                }
+            }
+        }
+        return matrix[b.length][a.length];
+    }
+
+    function loadChallenge() {
+        if (currentIndex >= challenges.length) {
+            finishGame();
+            return;
+        }
+        
+        const challenge = challenges[currentIndex];
+        elements.prompt.textContent = challenge.prompt;
+        elements.input.value = '';
+        elements.input.focus();
+        
+        elements.progress.style.width = `${(currentIndex / challenges.length) * 100}%`;
+        
+        currentState = 'typing';
+        elements.panel.className = 'bottom-panel';
+        elements.btn.textContent = 'Check';
+        elements.btn.disabled = true;
+    }
+
+    function checkAnswer() {
+        const challenge = challenges[currentIndex];
+        const userAnswer = sanitize(elements.input.value);
+        const expectedAnswer = sanitize(challenge.expected);
+        
+        currentState = 'checked';
+        elements.btn.textContent = 'Continue';
+        elements.input.blur();
+        
+        // Fuzzy logic: allow ~15% error margin, or exactly 1 character for short words.
+        const maxDistance = Math.max(1, Math.floor(expectedAnswer.length * 0.15));
+        const distance = getLevenshteinDistance(userAnswer, expectedAnswer);
+        
+        if (distance <= maxDistance) {
+            elements.panel.classList.add('state-correct');
+            // If it was a fuzzy match, we could optionally show the perfect answer, 
+            // but for a simple correct state, we'll just let it be green.
+            if (distance > 0) {
+                elements.panel.querySelector('.feedback-message.correct .feedback-title').innerHTML = `Almost perfect!<br><span style="font-size:1.1rem;color:#d1fae5;font-weight:normal;">Expected: ${challenge.expected}</span>`;
+            } else {
+                elements.panel.querySelector('.feedback-message.correct .feedback-title').textContent = 'Correct!';
+            }
+        } else {
+            elements.panel.classList.add('state-incorrect');
+            elements.correctDisplay.textContent = challenge.expected;
+            elements.scriptDisplay.textContent = challenge.kannada_script || '';
+            // Failed questions go to the end of the queue
+            challenges.push(challenge);
+        }
+    }
+
+    function handleNext() {
+        if (currentState === 'typing') {
+            checkAnswer();
+        } else {
+            currentIndex++;
+            loadChallenge();
+        }
+    }
+
+    function finishGame() {
+        elements.gameView.style.display = 'none';
+        elements.panel.style.display = 'none';
+        elements.endScreen.style.display = 'block';
+    }
+
+    elements.input.addEventListener('input', () => {
+        elements.btn.disabled = elements.input.value.trim().length === 0;
+    });
+
+    elements.input.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter' && !elements.btn.disabled) handleNext();
+    });
+    
+    document.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter' && currentState === 'checked') handleNext();
+    });
+
+    elements.btn.addEventListener('click', handleNext);
+
+    // Initialize
+    if (challenges.length > 0) {
+        loadChallenge();
+    } else {
+        elements.prompt.textContent = "No exercises available for this lesson.";
+    }
+</script>
 {% endblock %}

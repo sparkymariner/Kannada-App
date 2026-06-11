@@ -3,18 +3,80 @@
 {% block title %}ಕನ್ನಡ ಕಲಿ (Kannada Kali) - Home{% endblock %}
 
 {% block content %}
-<h1 class="kannada-font">ಕನ್ನಡ ಕಲಿ (Kannada Learning Portal)</h1>
-<p class="kannada-font">Welcome to your Kannada learning portal. Below is the list of lessons. Select a lesson to begin learning!</p>
+<div style="text-align: center; margin-bottom: 40px;">
+    <h1 class="kannada-font text-gradient" style="font-size: 3rem; margin-bottom: 10px; border: none; background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">ಕನ್ನಡ ಕಲಿ</h1>
+    <h2 style="font-size: 1.5rem; margin-top: 0; color: var(--text-muted); font-weight: 400;">Kannada Learning Portal</h2>
+    <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 20px auto 0;">Welcome to your interactive Kannada learning journey. Select a lesson below to master vocabulary, practice conversations, and test your skills.</p>
+</div>
 
-<div class="lessons-list">
+<style>
+    .lessons-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        gap: 24px;
+        margin-top: 30px;
+    }
+    
+    .lesson-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        margin-bottom: 0;
+        animation: fadeUp 0.5s ease backwards;
+    }
+    
+    /* Staggered animation for grid items */
+    {% for i in range(20) %}
+    .lesson-card:nth-child({{ loop.index }}) { animation-delay: {{ loop.index * 0.05 }}s; }
+    {% endfor %}
+    
+    .card-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: auto;
+        padding-top: 20px;
+    }
+    
+    .card-actions .button {
+        margin: 0;
+        flex: 1;
+        min-width: calc(33.333% - 8px);
+        font-size: 0.9rem;
+        padding: 10px 12px;
+    }
+    
+    .card-title-link {
+        text-decoration: none;
+        color: var(--text-main);
+        transition: color 0.2s;
+    }
+    
+    .card-title-link:hover {
+        color: var(--primary);
+    }
+</style>
+
+<div class="lessons-grid">
     {% for lesson in lessons %}
-    <div class="card">
-        <h3 class="kannada-font" style="margin-top: 0;"><a href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}" style="text-decoration: none; color: inherit;">{{ lesson.title }}</a></h3>
-        <p style="color: #666; margin-bottom: 15px;">Source PDF Pages: {{ lesson.source_pdf_page_start }} to {{ lesson.source_pdf_page_end }}</p>
-        <div>
-            <a class="button" href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}">Start Lesson</a>
-            <a class="button button-secondary" href="{{ url_for('lesson_vocabulary', lesson_id=lesson.id) }}">Vocabulary</a>
-            <a class="button button-secondary" href="{{ url_for('lesson_exercises', lesson_id=lesson.id) }}">Exercises</a>
+    <div class="card lesson-card">
+        <h3 class="kannada-font" style="margin-top: 0; margin-bottom: 8px;">
+            <a href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}" class="card-title-link">{{ lesson.title }}</a>
+        </h3>
+        
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px; display: flex; align-items: center;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px; color: var(--secondary)"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            {% if lesson.source_pdf_page_start > 0 %}
+                Source PDF Pages: {{ lesson.source_pdf_page_start }} - {{ lesson.source_pdf_page_end }}
+            {% else %}
+                Content Pending
+            {% endif %}
+        </p>
+        
+        <div class="card-actions">
+            <a class="button" href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}">Start</a>
+            <a class="button button-secondary" href="{{ url_for('lesson_vocabulary', lesson_id=lesson.id) }}">Vocab</a>
+            <a class="button button-secondary" href="{{ url_for('lesson_exercises', lesson_id=lesson.id) }}">Quiz</a>
         </div>
     </div>
     {% endfor %}
